@@ -4,11 +4,11 @@
 
 Yichi Zhang, Jianshan Zhou, Daxin Tian, Xuting Duan, Chunmian Lin, Kaige Qu, Ferheen Ayaz, Ruizhong Du, and Xiaofei Wang
 
-### [Video](https://github.com/user-attachments/assets/7d37eb62-4310-420f-a8e5-79c8d2a1c205) | [Method](#method) | [Results](#results) | [Getting Started](docs/GETTING_STARTED.md)
+### [Video](https://github.com/user-attachments/assets/98bd4142-7fe2-4eb6-8a87-a0563d4a382d) | [Method](#method) | [Results](#results) | [Getting Started](docs/GETTING_STARTED.md)
 
 </div>
 
-https://github.com/user-attachments/assets/7d37eb62-4310-420f-a8e5-79c8d2a1c205
+https://github.com/user-attachments/assets/98bd4142-7fe2-4eb6-8a87-a0563d4a382d
 
 DynaPilot is a two-stage visual trajectory planner that connects multi-trajectory generation and vehicle-footprint evaluation through a shared history memory. Its Future-Tube evaluator gathers local scene evidence at the positions and arrival times of each candidate's future vehicle footprint.
 
