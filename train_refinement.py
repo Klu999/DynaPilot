@@ -64,7 +64,7 @@ def main(objective=None):
     args=p.parse_args()
     if not callable(objective):
         raise RuntimeError("A training objective callable is required.")
-    if args.device!='cuda':p.error('This reference training recipe uses CUDA; CPU pipeline tests use train.py/train_core.py')
+    if args.device!='cuda':p.error('This training entrypoint requires CUDA')
     validate_splits(args.train_json,args.val_json)
     out=Path(args.output)
     if out.exists():raise FileExistsError(out)

@@ -32,13 +32,6 @@ python visualize.py --checkpoint /path/to/model \
 python train_core.py --help
 ```
 
-## Software checks
-
-```bash
-python -m unittest discover -s tests -v
-python tools/smoke_test.py --skip-selector --output outputs/smoke
-```
-
 ## Local page preview
 
 ```bash

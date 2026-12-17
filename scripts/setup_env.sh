@@ -14,5 +14,4 @@ else
     --index-url "https://download.pytorch.org/whl/$torch_flavor"
 fi
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python tools/check_environment.py
 echo 'Environment ready. Run: source .venv/bin/activate'

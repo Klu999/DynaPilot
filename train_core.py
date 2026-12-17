@@ -56,7 +56,7 @@ def parse_args():
     parser.add_argument("--split_txt_prefix", type=str, default="comma2k19", help="[Comma2k19] split 文件名前缀，如 comma2k19 -> comma2k19_train.txt")
     parser.add_argument("--dataset", type=str, choices=["comma2k19", "nuscenes"], required=True, help="数据集类型")
 
-    parser.add_argument("--train_json", type=str, default=None, help="[NuScenes] 训练集 JSON（由 tools/prepare_nuscenes_dynapilot.py 生成）")
+    parser.add_argument("--train_json", type=str, default=None, help="[NuScenes] 训练集 JSON")
     parser.add_argument("--val_json", type=str, default=None, help="[NuScenes] 验证集 JSON")
     parser.add_argument(
         "--future_target_manifest", type=str, default=None,
