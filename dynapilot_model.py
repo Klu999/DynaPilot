@@ -854,7 +854,7 @@ class TrajectoryTubeCostModule(nn.Module):
 
 
         legacy_input = legacy_trajectories
-        legacy = legacy_input.detach().clone()
+        legacy = legacy_input.clone()
         legacy[:, 0] = legacy_input[:, 0]
         seed = seed_trajectories.detach()
         if self.denoiser_mode == "replace":
@@ -1781,7 +1781,7 @@ class CounterfactualFutureTubeModule(TrajectoryTubeCostModule):
 
 
         legacy = torch.cat(
-            [legacy_trajectories[:, :1], legacy_trajectories[:, 1:].detach()],
+            [legacy_trajectories[:, :1], legacy_trajectories[:, 1:]],
             dim=1,
         )
         B, M = legacy.shape[:2]

@@ -220,8 +220,7 @@ class AdaptivePlanner(nn.Module):
 
     def forward(self, image, hidden=None, route_cmd=None, calib=None, **kwargs):
         self._history = None
-        with torch.no_grad():
-            old = self.base(image, hidden=hidden, route_cmd=route_cmd, calib=calib, **kwargs)
+        old = self.base(image, hidden=hidden, route_cmd=route_cmd, calib=calib, **kwargs)
         rows = torch.arange(len(image), device=image.device)
         old_choice = old[0].argmax(1)
         raw = old[-1]['v10_refined_trajectories'].clone()

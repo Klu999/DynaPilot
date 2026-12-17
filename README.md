@@ -5,7 +5,7 @@
 Yichi Zhang, Jianshan Zhou, Daxin Tian, Xuting Duan, Chunmian Lin, Kaige Qu,
 Ferheen Ayaz, Ruizhong Du, and Xiaofei Wang
 
-### [Video](https://github.com/user-attachments/assets/98bd4142-7fe2-4eb6-8a87-a0563d4a382d) | [Method](#method) | [Results](#results) | [Getting Started](docs/GETTING_STARTED.md)
+### [Video](https://github.com/user-attachments/assets/98bd4142-7fe2-4eb6-8a87-a0563d4a382d) | [Method](#method) | [Results](#results) | [Getting Started](docs/GETTING_STARTED.md) | [License](#license)
 
 </div>
 
@@ -28,6 +28,7 @@ DynaPilot is a two-stage visual trajectory planner that connects multi-trajector
 - [Method](#method)
 - [Getting Started](#getting-started)
 - [Code](#code)
+- [License](#license)
 
 ## Results
 
@@ -89,3 +90,7 @@ See [Getting Started](docs/GETTING_STARTED.md) for data inputs, training, evalua
 | Inference runtime | `runtime.py`, `exploration_planner.py`, `progress_planner.py` |
 | Evaluation and visualization | `evaluate.py`, `visualize.py` |
 | Core training | `train_core.py` |
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

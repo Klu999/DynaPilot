@@ -5,7 +5,7 @@ from pathlib import Path
 import zipfile
 
 ROOT=Path(__file__).resolve().parents[1]
-TOP={'.gitignore','.gitattributes','README.md','requirements.txt','requirements-torch.txt','environment.yml','SHA256SUMS'}
+TOP={'.gitignore','.gitattributes','README.md','LICENSE','requirements.txt','requirements-torch.txt','environment.yml','SHA256SUMS'}
 DIRS={'tools','scripts','tests','utils_comma2k19','.github','docs'}
 
 def release_files():
@@ -17,7 +17,7 @@ def release_files():
         if len(rel.parts)==1:
             if p.suffix!='.py' and p.name not in TOP:continue
         elif rel.parts[0] not in DIRS:continue
-        if p.suffix in {'.pyc','.log','.pth','.pt','.ckpt','.safetensors'}:continue
+        if p.suffix in {'.pyc','.log','.pth','.pt','.ckpt','.safetensors','.onnx','.bin','.npz','.npy'}:continue
         files.append(p)
     return sorted(files)
 
